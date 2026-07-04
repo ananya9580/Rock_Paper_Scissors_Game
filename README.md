@@ -15,6 +15,4 @@ Play against the computer, track scores, and enjoy an interactive UI.
 - JavaScript  
 
 ## ▶️ How to Play
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ananya9580/stone-paper-scissor.git
+
