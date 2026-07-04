@@ -15,4 +15,4 @@ Play against the computer, track scores, and enjoy an interactive UI.
 - JavaScript  
 
 ## ▶️ How to Play
-https://ananya9580.github.io/Rock_Paper_Scissors_Game/
+(https://ananya9580.github.io/Rock_Paper_Scissors_Game/)
